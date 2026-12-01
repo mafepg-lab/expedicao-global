@@ -149,10 +149,10 @@ function renderLesson(focus = true) {
   if(next) next.addEventListener('click',()=>{state.selected=null;state.feedback=null;if(state.index<4){state.index++;renderLesson();}else{state.phase='profile';state.index=0;renderProfile();}});
 }
 function profileDescription() {
-  const sum = state.profile.reduce((a,b)=>a+b,0);
-  if(sum<=1) return 'Suas respostas mostram uma atenção maior à estabilidade e ao acesso ao dinheiro.';
-  if(sum<=3) return 'Suas respostas sugerem que você considera tanto a estabilidade quanto a possibilidade de oscilações.';
-  return 'Suas respostas sugerem maior abertura a oscilações e a objetivos de prazo mais longo.';
+  const tolerance = ['Você prefere pouca oscilação.', 'Você aceita alguma oscilação se entender o contexto.', 'Você aceita oscilações maiores, sabendo que pode haver perdas.'][state.profile[0]];
+  const horizon = ['Você imagina precisar do dinheiro em breve ou ainda não sabe quando.', 'Você imagina precisar do dinheiro daqui a alguns anos.', 'Você imagina precisar do dinheiro daqui a muitos anos.'][state.profile[1]];
+  const objective = ['Sua prioridade de aprendizagem é entender o acesso ao dinheiro.', 'Sua prioridade de aprendizagem é entender o equilíbrio entre objetivos e riscos.', 'Sua prioridade de aprendizagem é entender o longo prazo e as perdas possíveis.'][state.profile[2]];
+  return `${tolerance} ${horizon} ${objective}`;
 }
 function renderProfile(focus = true) {
   const complete = state.profile.every(Number.isInteger);

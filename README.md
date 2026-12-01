@@ -48,3 +48,5 @@ Para concluir a inscrição, é necessário disponibilizar um link que o públic
 ## Uso de IA
 
 O Codex (OpenAI) foi usado para pesquisar o enunciado público, elaborar conteúdo, programar a experiência e preparar documentação. O time participante deve revisar fatos, exemplos, fontes, código e direitos de uso, compreender a solução e registrar quaisquer outras ferramentas ou contribuições utilizadas antes da entrega.
+
+A licença dos arquivos originais do projeto ainda deve ser escolhida pelo time antes da publicação no GitHub. Os materiais de terceiros mantêm seus próprios termos de uso e licenças.
