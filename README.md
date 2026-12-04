@@ -82,4 +82,6 @@ Verifique o edital completo para conhecer as demais condições e a forma de env
 
 O time participante deve revisar fatos, exemplos, fontes, código e direitos de uso, compreender a solução e registrar quaisquer outras ferramentas ou contribuições antes da entrega.
 
-A licença dos arquivos originais do projeto ainda deve ser escolhida pelo time antes da publicação no GitHub. Os materiais de terceiros mantêm seus próprios termos de uso e licenças.
+## Licença
+
+O código e os textos originais do projeto estão sob a licença [MIT](LICENSE). Ela não se aplica a materiais de terceiros, que mantêm seus próprios termos de uso e licenças: a personagem Lina e sua imagem (Glina), as fontes do Google Fonts e as imagens geradas por IA em `dist/assets/`, cujos direitos de uso dependem dos termos da ferramenta que as gerou.
