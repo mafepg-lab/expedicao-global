@@ -147,12 +147,14 @@ h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacin
 .arena-top{display:flex;justify-content:space-between;align-items:center;color:#fff;gap:.8rem;flex-wrap:wrap}
 .arena-top h2{font-size:clamp(1.5rem,4.5vw,2.2rem);margin:0}
 .arena-top .count{background:rgba(255,255,255,.1);border-radius:999px;padding:.35rem .8rem;font-weight:700;font-size:.85rem;color:var(--mint)}
-.deck{position:relative;height:clamp(300px,52vh,380px);display:grid;place-items:center;perspective:900px}
+.deck{position:relative;min-height:clamp(300px,52vh,380px);display:grid;place-items:center;perspective:900px}
 .zone{position:absolute;top:0;bottom:0;width:30%;display:flex;align-items:center;font-weight:800;font-size:clamp(1rem,3vw,1.4rem);letter-spacing:.06em;opacity:.35;transition:opacity .2s,transform .2s;pointer-events:none;color:#fff}
 .zone.left{left:0;justify-content:flex-start;padding-left:.4rem}
 .zone.right{right:0;justify-content:flex-end;padding-right:.4rem}
 .zone.hot{opacity:1;transform:scale(1.15)}
 .card{position:absolute;width:min(440px,84%);min-height:250px;background:#fff;border-radius:26px;box-shadow:0 24px 60px rgba(0,0,0,.35);padding:1.6rem 1.5rem 1.3rem;display:flex;flex-direction:column;justify-content:space-between;touch-action:none;user-select:none;cursor:grab;will-change:transform}
+/* Cartas empilhadas na mesma célula da grade: o baralho cresce com o texto (zoom de 200%) e não cobre os botões. */
+.deck>.card{position:relative;grid-area:1/1}
 .card.back{transform:translateY(16px) scale(.94);opacity:.55;filter:blur(.5px);pointer-events:none}
 .card.back2{transform:translateY(30px) scale(.88);opacity:.3;pointer-events:none}
 .card.enter{animation:cardIn .45s cubic-bezier(.2,.9,.3,1.25)}
@@ -176,7 +178,7 @@ h1,h2{font-family:'DM Serif Display',Georgia,serif;font-weight:400;letter-spacin
 .hint{color:#9ab8b1;text-align:center;font-size:.82rem;margin:0}
 .explain{position:fixed;inset:auto 0 0 0;z-index:30;display:flex;justify-content:center;padding:1rem;animation:up .35s cubic-bezier(.2,.9,.3,1.2)}
 @keyframes up{from{transform:translateY(110%)}}
-.explain .panel{width:min(620px,100%);padding:1.3rem 1.4rem;border-top:6px solid var(--coral)}
+.explain .panel{width:min(620px,100%);max-height:calc(100vh - 2rem);max-height:calc(100dvh - 2rem);overflow-y:auto;overscroll-behavior:contain;padding:1.3rem 1.4rem;border-top:6px solid var(--coral)}
 .explain.good .panel{border-top-color:var(--good)}
 .explain h3{margin:.2rem 0 .3rem;font-size:1.25rem;color:var(--deep)}
 .explain p{line-height:1.55;color:#3f5c5a;margin:.2rem 0 1rem}
