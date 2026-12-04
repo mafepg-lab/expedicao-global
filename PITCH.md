@@ -20,7 +20,7 @@ Mostre a tela de resultados. “A experiência compara respostas de antes e depo
 
 **2:15–2:45 — Testes reais**
 
-Mostre a tabela de resultados do [README](README.md#evidências-e-entregas-do-hacklab). “Testamos com três adultos que nunca tinham investido em cotas tokenizadas. Eles levaram de 6 a 13 minutos. No aquecimento, acertaram em média 1 de 5 perguntas; no desafio final, as três pessoas acertaram as 5. Ninguém relatou dificuldade, então não mudamos o jogo depois dos testes. É uma amostra pequena: o resultado mostra que a experiência funcionou com essas pessoas, não prova que funciona para todo mundo.”
+Mostre a tabela de resultados do [README](README.md#evidências-e-entregas-do-hacklab). “Testamos com três adultos que nunca tinham investido em cotas tokenizadas. Eles levaram de 6 a 13 minutos. No aquecimento, acertaram em média pouco mais de 1 das 5 perguntas; no desafio final, as três pessoas acertaram as 5. Ninguém relatou dificuldade, então não mudamos o jogo depois dos testes. É uma amostra pequena: o resultado mostra que a experiência funcionou com essas pessoas, não prova que funciona para todo mundo.”
 
 **2:45–3:00 — Fechamento**
 
