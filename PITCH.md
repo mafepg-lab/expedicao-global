@@ -1,6 +1,6 @@
 # Roteiro para vídeo de até 3 minutos
 
-Este é um texto de apoio: ajuste-o à experiência real e substitua os campos pendentes apenas depois dos testes. Grave a tela em um celular ou em visualização móvel, a partir do link público: ele abre direto na Expedição Global, que é a página principal. As outras páginas do repositório (Mundo em Cartas e a variante animada) não entram no vídeo; a estrutura completa está no [README](README.md#arquivos).
+Este é um texto de apoio: ajuste as falas ao seu jeito. Grave a tela em um celular ou em visualização móvel, a partir do link público: ele abre direto na Expedição Global, que é a página principal. As outras páginas do repositório (Mundo em Cartas e a variante animada) não entram no vídeo; a estrutura completa está no [README](README.md#arquivos).
 
 **0:00–0:25 — O problema**
 
@@ -20,7 +20,7 @@ Mostre a tela de resultados. “A experiência compara respostas de antes e depo
 
 **2:15–2:45 — Testes reais**
 
-“Testamos com [número real] pessoas do público. Elas levaram [tempos observados]. [Dificuldade real] nos levou a mudar [mudança real].” Use somente dados efetivamente observados; se os testes ainda não aconteceram, diga que estão pendentes.
+Mostre a tabela de resultados do [README](README.md#evidências-e-entregas-do-hacklab). “Testamos com três adultos que nunca tinham investido em cotas tokenizadas. Eles levaram de 6 a 13 minutos. No aquecimento, acertaram em média 1 de 5 perguntas; no desafio final, as três pessoas acertaram as 5. Ninguém relatou dificuldade, então não mudamos o jogo depois dos testes. É uma amostra pequena: o resultado mostra que a experiência funcionou com essas pessoas, não prova que funciona para todo mundo.”
 
 **2:45–3:00 — Fechamento**
 

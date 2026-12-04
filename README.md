@@ -1,6 +1,6 @@
 # Expedição Global com a Lina
 
-Um jogo de educação financeira criado para o desafio **Meu primeiro investimento internacional**, do HackLab Glina 2026. O público escolhido são adultos que nunca investiram e desejam entender o tema antes de tomar qualquer decisão. A partida pretende caber em 10 a 15 minutos; o tempo precisa ser confirmado com pessoas reais.
+Um jogo de educação financeira criado para o desafio **Meu primeiro investimento internacional**, do HackLab Glina 2026. O público escolhido são adultos que nunca investiram e desejam entender o tema antes de tomar qualquer decisão. A partida pretende caber em até 15 minutos: nos testes com três pessoas, levou de 6 a 13 minutos (média de 8 min 40 s).
 
 ## O que o jogo faz
 
@@ -52,16 +52,31 @@ O time deve decidir o que manter antes de publicar.
 
 Os valores são inventados e não representam produtos, regras, preços ou taxas da Glina. O laboratório parte de 20 cotas fictícias de US$ 10 com o dólar a R$ 5,00 (R$ 1.000) e calcula o saldo em reais como cotas × preço × câmbio. Não considera aportes, impostos, custos, inflação ou reinvestimento. Não há previsão, sugestão de alocação, garantia de retorno ou análise de adequação.
 
-Pontos, estrelas e combos servem para motivar e não provam aprendizagem. As perguntas de antes e depois são semelhantes, mas não foram validadas psicometricamente. A resposta aberta precisa de avaliação humana. A duração também é uma hipótese até o teste com participantes. Os textos das cartas devem ser revisados pelo time.
+Pontos, estrelas e combos servem para motivar e não provam aprendizagem. As perguntas de antes e depois são semelhantes, mas não foram validadas psicometricamente. A resposta aberta precisa de avaliação humana. Os textos das cartas devem ser revisados pelo time.
 
 ## Evidências e entregas do HackLab
 
-O protocolo e as fichas anônimas estão em [TESTES.md](TESTES.md). **Os testes com três pessoas ainda não foram realizados nem registrados neste repositório.** Não invente participantes, resultados ou alterações. O roteiro de vídeo está em [PITCH.md](PITCH.md).
+O protocolo e as fichas anônimas estão em [TESTES.md](TESTES.md). O roteiro de vídeo está em [PITCH.md](PITCH.md).
+
+**Testes realizados em 04/12/2026** com três adultos sem experiência com cotas tokenizadas, de fora da equipe (P1, P2 e P3), na versão publicada em <https://expedicao-global.adv242adv.workers.dev/>:
+
+| Pessoa | Acertos antes | Acertos depois | Tempo |
+|---|---|---|---|
+| P1 | 0/5 | 5/5 | 7 min 15 s |
+| P2 | 2/5 | 5/5 | 5 min 57 s |
+| P3 | 2/5 | 5/5 | 12 min 48 s |
+
+- Média de acertos: 1,33/5 antes e 5/5 depois. As três pessoas melhoraram e terminaram em menos de 15 minutos.
+- Por conceito, os maiores saltos foram em tokenização e registro (0/3 antes, 3/3 depois).
+- Nenhuma pessoa relatou dificuldade ou sugestão, e a equipe não fez mudanças no jogo depois dos testes.
+- A explicação aberta não foi registrada por nenhuma das três pessoas.
+
+Limites: a amostra é pequena e de conveniência, sem grupo de comparação, e as perguntas de antes e depois não são idênticas. A diferença descreve estes três registros e não comprova eficácia geral. O tempo exibido pelo jogo é aproximado.
 
 Para concluir a inscrição, é preciso:
-- disponibilizar um link que o público consiga abrir no celular;
+- disponibilizar um link que o público consiga abrir no celular (usado nos testes: <https://expedicao-global.adv242adv.workers.dev/>);
 - publicar os arquivos e o README em um GitHub público (feito: veja o link do repositório acima);
-- realizar e documentar os testes com pelo menos três pessoas do público escolhido;
+- realizar e documentar os testes com pelo menos três pessoas do público escolhido (feito: veja acima);
 - gravar um vídeo de até três minutos.
 
 Verifique o edital completo para conhecer as demais condições e a forma de envio. O site do evento informa prazo final de 4 de dezembro de 2026, às 23h59, horário de Brasília. Pessoas menores de idade devem consultar a autorização de responsável indicada no edital.
