@@ -58,7 +58,7 @@ O protocolo e as fichas anônimas estão em [TESTES.md](TESTES.md). **Os testes 
 
 Para concluir a inscrição, é preciso:
 - disponibilizar um link que o público consiga abrir no celular;
-- publicar os arquivos e o README em um GitHub público (o repositório acima foi criado como privado e precisa ser tornado público em *Settings → General → Danger Zone → Change visibility*);
+- publicar os arquivos e o README em um GitHub público (feito: veja o link do repositório acima);
 - realizar e documentar os testes com pelo menos três pessoas do público escolhido;
 - gravar um vídeo de até três minutos.
 
