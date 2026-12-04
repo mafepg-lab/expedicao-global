@@ -1,6 +1,6 @@
 # Roteiro para vídeo de até 3 minutos
 
-Este é um texto de apoio: ajuste-o à experiência real e substitua os campos pendentes apenas depois dos testes. Grave a tela em um celular ou em visualização móvel.
+Este é um texto de apoio: ajuste-o à experiência real e substitua os campos pendentes apenas depois dos testes. Grave a tela em um celular ou em visualização móvel, a partir do link público: ele abre direto na Expedição Global, que é a página principal. As outras páginas do repositório (Mundo em Cartas e a variante animada) não entram no vídeo; a estrutura completa está no [README](README.md#arquivos).
 
 **0:00–0:25 — O problema**
 

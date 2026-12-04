@@ -31,16 +31,18 @@ As fontes opcionais vêm do Google Fonts, e a imagem da Lina vem do site do Hack
 
 ### Arquivos
 
+O endereço principal do site (`/`, que serve `dist/index.html`) abre direto a Expedição Global. As outras páginas ficam em endereços próprios, listados abaixo.
+
 | Arquivo | Papel |
 |---|---|
-| `dist/index.html` | Página do jogo principal (Expedição Global) |
+| `dist/index.html` | Página principal: o jogo Expedição Global |
 | `dist/jogo.js` | Lógica, textos das cartas, perguntas e laboratório |
 | `dist/jogo.css` | Visual e animações |
 | `dist/jogo-art.js` | Ilustrações vetoriais (SVG) originais das ilhas, desenhadas no código |
-| `dist/jogo.html` | Redireciona para a página inicial, para manter links antigos |
+| `dist/jogo.html` | Redireciona para a página principal, para que links antigos continuem funcionando |
 
 **Outras versões guardadas na pasta, que não são a versão principal:**
-- `dist/mundo.html` (com `game.js`, `game.css` e `content.js`): o jogo de cartas “Mundo em Cartas”.
+- `dist/mundo.html` (com `game.js`, `game.css` e `content.js`): o jogo de cartas “Mundo em Cartas”, que era a página inicial antes da Expedição Global. Continua acessível em `/mundo.html`; o planejamento dele está em [BLUEPRINT.md](BLUEPRINT.md).
 - `dist/jogo-animado.html` (com `expedicao-*.js/css` e `dist/assets/`): uma variante da Expedição com imagens geradas por IA, descrita em [LEIA-EXPEDICAO-ANIMADA.md](LEIA-EXPEDICAO-ANIMADA.md).
 - `dist/app.js` e `dist/style.css`: a trilha original em formato de quiz, hoje sem página que os carregue.
 
