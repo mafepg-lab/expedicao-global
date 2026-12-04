@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#122c38">
+  <meta name="description" content="Um jogo de cartas para descobrir o que é uma cota tokenizada e quais são seus riscos.">
+  <title>Mundo em Cartas · Uma aventura com a Lina</title>
+  <link rel="stylesheet" href="game.css">
+  <script src="content.js" defer></script>
+  <script src="game.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#jogo">Ir para o jogo</a>
+  <div class="sky" aria-hidden="true"><span class="sky-star s1">✦</span><span class="sky-star s2">✧</span><span class="sky-star s3">✦</span><span class="sky-star s4">✧</span></div>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="logo" href="mundo.html" aria-label="Mundo em Cartas, início"><span class="logo-icon" aria-hidden="true">✦</span><span>mundo <strong>em cartas</strong></span></a>
+      <div id="hud" class="hud" hidden><span id="hud-stage" class="hud-stage"></span><span id="hud-count" class="hud-count"></span><button type="button" id="restart" class="restart">Recomeçar</button></div>
+      <span id="header-note" class="header-note">UMA AVENTURA COM A LINA</span>
+    </div>
+  </header>
+  <main id="jogo" class="game-shell" tabindex="-1">
+    <div id="screen" aria-live="polite"></div>
+  </main>
+  <footer class="footer"><span>HackLab Glina 2026 · Experiência educativa</span><a href="./" style="color:inherit;font-weight:700">🎮 Ir para o jogo principal: Expedição Global</a><span>Tudo aqui é fictício. Nenhum dinheiro real é usado.</span></footer>
+  <noscript><p class="no-script">Ative o JavaScript no navegador para jogar.</p></noscript>
+</body>
+</html>

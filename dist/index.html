@@ -2,70 +2,35 @@
 <html lang="pt-BR">
 <head>
   <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#102d36">
-  <meta name="description" content="Uma jornada curta e interativa para entender cotas tokenizadas e seus riscos.">
-  <title>Primeiro Passo Global</title>
-  <link rel="stylesheet" href="style.css">
-  <script src="app.js" defer></script>
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#0f2c34">
+  <meta name="description" content="Jogo educativo com a Lina: desvende mitos e fatos sobre cotas tokenizadas, câmbio e risco.">
+  <title>Expedição Global com a Lina — o jogo</title>
+  <link rel="stylesheet" href="jogo.css">
+  <script src="jogo-art.js" defer></script>
+  <script src="jogo.js" defer></script>
 </head>
 <body>
-  <a class="skip-link" href="#conteudo">Ir para o conteúdo</a>
-  <header class="site-header">
-    <div class="header-inner">
-      <a class="brand" href="./" aria-label="Primeiro Passo Global, início">
-        <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
-        <span>primeiro passo <strong>global</strong></span>
-      </a>
-      <span class="header-tag">Uma jornada com a Lina</span>
+  <div class="sky" aria-hidden="true"><span class="blob b1"></span><span class="blob b2"></span><span class="blob b3"></span></div>
+  <canvas id="fx" aria-hidden="true"></canvas>
+
+  <header class="hud">
+    <a class="brand" href="./" aria-label="Expedição Global, início">
+      <span class="brand-mark" aria-hidden="true"><span></span><span></span><span></span><span></span></span>
+      <span class="brand-text">expedição <strong>global</strong></span>
+    </a>
+    <div class="hud-right">
+      <div class="hud-chip" id="score-chip" title="Pontos de conhecimento"><span aria-hidden="true">✦</span> <strong id="score">0</strong><span class="sr-only"> pontos</span></div>
+      <div class="hud-chip combo" id="combo-chip" hidden><span>combo</span> <strong id="combo">x1</strong></div>
+      <button class="hud-btn" id="mute" type="button" aria-pressed="false" aria-label="Desligar som">🔊</button>
     </div>
   </header>
 
-  <main id="conteudo" tabindex="-1">
-    <section id="welcome" class="welcome shell" aria-labelledby="welcome-title">
-      <div class="welcome-copy">
-        <div class="eyebrow"><span class="eyebrow-dot"></span> APRENDER ANTES DE DECIDIR</div>
-        <h1 id="welcome-title">O mundo dos investimentos pode fazer <em>sentido.</em></h1>
-        <p class="intro">Em uma conversa com a Lina, descubra o que uma cota tokenizada representa, o que ela não garante e quais perguntas fazer antes de investir.</p>
-        <div class="welcome-details" aria-label="Detalhes da jornada">
-          <span><span aria-hidden="true">◷</span> Cerca de 10 a 15 minutos</span>
-          <span><span aria-hidden="true">◇</span> Exemplos fictícios</span>
-          <span><span aria-hidden="true">✓</span> Sem cadastro</span>
-        </div>
-        <button id="start" class="button button-primary" type="button">Começar a jornada</button>
-        <p class="privacy-note">Você não precisa informar nome ou dados financeiros. O progresso fica só nesta aba.</p>
-      </div>
-      <div class="welcome-art" aria-hidden="true">
-        <div class="art-halo"></div>
-        <div class="art-orbit orbit-one"></div><div class="art-orbit orbit-two"></div>
-        <div class="art-label art-label-one">entender <strong>≠</strong> investir</div>
-        <div class="art-label art-label-two"><span>✦</span> um passo de cada vez</div>
-        <img class="lina-welcome" src="https://www.hacklabglina.com/assets/img/lina/web/lina-ola.png" alt="" onerror="this.hidden=true">
-        <div class="art-bubble"><span>Olá, eu sou a Lina!</span><strong>Vamos descobrir juntas?</strong></div>
-      </div>
-    </section>
+  <main id="game" tabindex="-1" aria-live="polite"></main>
 
-    <section id="journey" class="journey shell" hidden aria-label="Jornada de aprendizagem">
-      <div class="journey-top">
-        <div>
-          <div class="eyebrow"><span class="eyebrow-dot"></span> SUA JORNADA</div>
-          <p id="step-label" class="step-label"></p>
-        </div>
-        <button id="restart" class="text-button" type="button">Recomeçar</button>
-      </div>
-      <div class="progress-track" aria-hidden="true"><div id="progress-fill" class="progress-fill"></div></div>
-      <p id="progress-text" class="sr-only" aria-live="polite"></p>
-      <div class="journey-layout">
-        <aside class="journey-aside" aria-label="Etapas da jornada">
-          <p class="aside-title">SEU CAMINHO</p>
-          <ol id="step-list" class="step-list"></ol>
-          <div class="aside-note"><span class="aside-note-icon">✳</span><p>Aprender é fazer perguntas. Não precisa saber tudo de primeira.</p></div>
-        </aside>
-        <div id="screen" class="screen" aria-live="polite"></div>
-      </div>
-    </section>
-  </main>
-  <footer class="site-footer shell"><span>Uma experiência educativa para o HackLab Glina 2026.</span><span>Sem dinheiro real ou indicação de investimento.</span></footer>
-  <noscript><p class="noscript">Para fazer a jornada, habilite o JavaScript no navegador.</p></noscript>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+
+  <footer class="foot">Jogo educativo do HackLab Glina 2026 · exemplos fictícios · sem dinheiro real nem indicação de investimento.</footer>
+  <noscript><p class="noscript">Para jogar, habilite o JavaScript no navegador.</p></noscript>
 </body>
 </html>

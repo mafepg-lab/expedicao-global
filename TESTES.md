@@ -5,7 +5,7 @@
 ## Preparação
 
 1. Abra a experiência em um celular, preferencialmente com uma conexão que a pessoa teria normalmente. Anote o aparelho/navegador em termos gerais, sem identificar a pessoa.
-2. Peça que a pessoa use a trilha por conta própria. Cronometre desde o início até o fim e observe onde hesita, sem ensinar as respostas. Não grave áudio ou imagem sem consentimento específico.
+2. Peça que a pessoa jogue por conta própria. Observe se ela entende que deve arrastar cada carta para “mito” ou “fato” (ou usar os botões), se o cronômetro gera pressão demais e se ela lê as explicações da Lina. Cronometre desde o início até o fim e observe onde hesita, sem ensinar as respostas. Não grave áudio ou imagem sem consentimento específico.
 3. Na tela final, anote os acertos antes/depois e por conceito, se a pessoa concordar. A própria pessoa pode escolher baixar o resumo. Não copie informações pessoais que ela possa ter digitado na resposta aberta.
 4. Pergunte: “Como você explicaria uma cota tokenizada a outra pessoa?” e “O que esse token não garante? Dê um exemplo de risco e uma pergunta que faria antes de investir.” Registre uma síntese anônima, não uma frase atribuível à pessoa.
 5. Pergunte o que confundiu, o que ajudou e se alguma tela foi difícil de usar. Teste também aumento de texto e uso sem áudio. Confirme se o percurso cabe em 15 minutos.

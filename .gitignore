@@ -1,0 +1,20 @@
+# Dependências e logs (o projeto não usa build, mas por precaução)
+node_modules/
+npm-debug.log*
+*.log
+
+# Variáveis de ambiente e segredos
+.env
+.env.*
+
+# Arquivos de sistema
+.DS_Store
+Thumbs.db
+desktop.ini
+*.tmp
+~$*
+
+# Editores
+.vscode/
+.idea/
+*.swp
