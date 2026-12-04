@@ -49,6 +49,8 @@ function lesson(){
   const article=['da','da','da','do','do'][state.index];screen.querySelector('.lesson-copy h2').textContent=`A carta ${article} ${c.name.toLowerCase()}.`;
   screen.querySelector('#lesson-back').hidden=state.review;
   const flip=screen.querySelector('#flip');flip.addEventListener('click',()=>{state.flipped=!state.flipped;flip.classList.toggle('is-flipped',state.flipped);flip.setAttribute('aria-pressed',String(state.flipped));flip.setAttribute('aria-label',`${state.flipped?'Desvirar':'Virar'} a carta ${c.name}`);screen.querySelector('#lesson-details').hidden=!state.flipped;screen.querySelector('#flip-hint').hidden=state.flipped;});
+  // Ao rever uma carta já coletada, ela abre virada para que o conteúdo e o botão de voltar apareçam sem passo extra.
+  if(state.review)flip.click();
   const returnBoard=()=>{state.phase='board';board();};screen.querySelector('#lesson-back').addEventListener('click',returnBoard);
   screen.querySelector('#lesson-continue').addEventListener('click',()=>{if(state.review){returnBoard();return;}state.phase='challenge';state.lessonSolved=false;challenge();});
 }
