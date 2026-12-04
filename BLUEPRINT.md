@@ -1,5 +1,7 @@
 # Blueprint — Mundo em Cartas
 
+> Este é o planejamento do Mundo em Cartas, o primeiro protótipo do time. Hoje ele não é a página principal: o endereço principal abre a Expedição Global (`dist/index.html`), e o Mundo em Cartas fica em `dist/mundo.html`. A lista de páginas está no [README](README.md#arquivos).
+
 ## Ideia
 
 Uma aventura de cartas com a Lina, para adultos iniciantes. A pessoa começa com um aquecimento, vira e coleta cinco cartas e enfrenta cenários fictícios. A recompensa é reunir ideias e entender riscos: o jogo não simula ganho real e não indica investimentos.
@@ -37,12 +39,13 @@ Uma aventura de cartas com a Lina, para adultos iniciantes. A pessoa começa com
 ## Arquivos do jogo
 
 ```text
-mundo-em-cartas-codex/
+expedicao-global/
 ├── dist/
-│   ├── index.html     abertura do jogo
+│   ├── mundo.html     abertura do Mundo em Cartas
 │   ├── game.css       aparência, animações e layout para celular
 │   ├── game.js        estados, cartas, missões e simulação
-│   └── content.js     textos e perguntas educativas
+│   ├── content.js     textos e perguntas educativas
+│   └── …              demais arquivos, da Expedição Global e de outras versões (veja o README)
 ├── BLUEPRINT.md
 ├── PROMPT_PARA_CLAUDE.md
 ├── TESTES.md
