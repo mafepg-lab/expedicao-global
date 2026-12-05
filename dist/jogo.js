@@ -602,7 +602,7 @@ function renderResults() {
   });
   $('#tb').addEventListener('input', e => { state.teachback = e.target.value; });
   $('#dl').addEventListener('click', () => download(pre, post));
-  $('#again').addEventListener('click', () => { state.combo = 0; updateHud(); renderStart(); });
+  $('#again').addEventListener('click', () => { state = fresh(); shownScore = 0; updateHud(); renderStart(); });
 }
 function download(pre, post) {
   const secs = Math.round((state.finishedAt - state.startedAt) / 1000);
